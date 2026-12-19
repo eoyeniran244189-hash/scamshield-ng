@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield NG",
+  "description": "AI-powered Nigerian scam detection dashboard for inspecting suspicious WhatsApp messages, SMS alerts, emails, phishing attempts, investment offers, and impersonation scams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
